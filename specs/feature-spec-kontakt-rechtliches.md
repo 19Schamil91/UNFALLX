@@ -1,8 +1,10 @@
 # Feature-Spezifikation: Kontakt, Impressum, Datenschutz
 
+**Abgleich:** `functional-map.md` (**Telefon** als gleichwertiger Erstkontakt; **Region** Berlin & Umland, Vor-Ort/Büro). `global-spec.md` (rechtlicher Rahmen DACH/DE).
+
 ## 1. Zweck
 
-- **Kontakt:** Schnittstelle für Rückfragen ohne Formular (Telefon, E-Mail, ggf. Adresse, Öffnungszeiten).
+- **Kontakt:** zentrale Stelle für **Telefon**, **E-Mail**, **Adresse** und Einordnung **Erreichbarkeit** (**Schwerpunkt Berlin & Umland**; **Vor-Ort-Termine** und/oder **Bürobesuch** — inhaltlich klar, Formulierung darf leicht von anderen Seiten abweichen).
 - **Impressum:** **Pflicht** für geschäftsmäßige Webseiten in Deutschland (rechtliche Pflichtangaben).
 - **Datenschutz:** **Transparenz**, wie personenbezogene Daten verarbeitet werden — **Pflicht**, sobald z. B. ein Kontaktformular Daten speichert oder per E-Mail versendet.
 
@@ -10,17 +12,18 @@
 
 ## 2. Nutzer und Kontext
 
-- Nutzer sucht **Telefonnummer** oder **Adresse**.
+- Nutzer sucht **Telefonnummer** (häufig **sofort** nach Unfall) oder **Adresse** fürs Büro.
 - Behörden, Partner oder skeptische Besucher prüfen **Impressum**.
 
 ## 3. Sichtbare Inhalte
 
 ### 3.1 Kontakt-Seite (oder Bereich)
 
-- Firmenname  
-- Telefon (klickbar auf Mobilgeräten)  
-- E-Mail (klickbar `mailto:`)  
-- Vollständige Postadresse (falls Besuche / Termine am Ort)  
+- Firmenname / Markenauftritt (**UNFALLX** wie im übrigen Auftritt)
+- **Telefon** — **prominent** (nicht nur Kleingedrucktes); auf Mobilgeräten **anklickbar** (`tel:`)
+- E-Mail (klickbar `mailto:`)
+- Vollständige Postadresse (Büro, Anfahrt — falls Besuche / Termine am Ort)
+- Kurzblock **Einzugsgebiet / Erreichbarkeit:** Berlin & Umland; Vor-Ort möglich; Bürotermin — **ehrlich**, ohne überzogene Reichweite
 - Optional: Öffnungszeiten, Anfahrt (Karte optional, später)
 
 ### 3.2 Impressum
@@ -47,15 +50,22 @@
 
 - **Mehrere Standorte:** klar strukturieren, welcher Standort für welche Region zuständig ist (falls relevant).
 - **Formular + Datenschutz:** die Datenschutzerklärung muss die **Formular-Datenverarbeitung** abdecken, sobald das Formular live geht.
+- **Nur Telefon, kein Formular:** Kontaktseite muss die **Nummer** so zeigen, dass sie auch **ohne** vorherige Navigation von anderen Seiten **direkt** nutzbar ist, wenn Nutzer per Link/Titel hier landen.
 
 ## 6. Abhängigkeiten
 
 - **Anfrage-Feature:** Checkbox im Formular verlinkt hierher (Datenschutz).
 - Globale Navigation / Footer: **immer** erreichbar (außer in Sonderfällen wie Druck-Layout — optional).
+- **Telefonnummer** einheitlich mit **Startseite** und **Leistungen** (gleiche Ziffern).
 
 ## 7. Akzeptanzkriterien
 
 - [ ] **Impressum** ist eine eigene Seite (oder klar eigener Abschnitt) und vom **Footer jeder Hauptseite** erreichbar.
 - [ ] **Datenschutz** ebenso erreichbar.
-- [ ] **Kontakt** enthält mindestens eine **Rückrufmöglichkeit** (Telefon oder E-Mail).
+- [ ] **Kontakt** enthält **Telefon** und mindestens **eine** weitere Rückmeldemöglichkeit (E-Mail und/oder Adresse, je nach Betrieb) — **Telefon** ist **prominent** sichtbar.
+- [ ] **Region / Erreichbarkeit** (Berlin & Umland, Vor-Ort/Büro) ist auf der Kontakt-Seite **verständlich** beschrieben.
 - [ ] Keine toten Links von der Checkbox im Formular zur Datenschutzerklärung.
+
+---
+
+*Version: 1.1 — Telefon-Prominenz, Region, konsistente Rufnummer.*
