@@ -1,0 +1,11 @@
+# Betriebssystem
+Thumbs.db
+.DS_Store
+
+# Umgebung / Geheimnisse (später, falls Code dazukommt)
+.env
+.env.*
+
+# Editor (optional lokal; viele Teams committen .vscode mit — hier ignorieren)
+.vscode/
+.idea/
